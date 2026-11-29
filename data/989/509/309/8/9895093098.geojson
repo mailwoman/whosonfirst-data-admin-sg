@@ -9,7 +9,19 @@
     "geom:bbox":"103.93333,1.33333,103.93333,1.33333",
     "geom:latitude":1.33333,
     "geom:longitude":103.93333,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Ulu Bedok",
+    "gn:country_code":"SG",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1880159,
+    "gn:latitude":1.33333,
+    "gn:longitude":103.93333,
+    "gn:modification_date":"2024-04-04",
+    "gn:name":"Ulu Bedok",
     "gn:population":276990,
+    "gn:timezone":"Asia/Singapore",
     "iso:country":"SG",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1729834131 (Singapore), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1880159: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1880159"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895093098,
-    "wof:lastmodified":1795747248,
+    "wof:lastmodified":1795933115,
     "wof:name":"Ulu Bedok",
     "wof:parent_id":1729834131,
     "wof:placetype":"locality",

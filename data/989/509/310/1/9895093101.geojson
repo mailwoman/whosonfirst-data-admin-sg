@@ -9,7 +9,19 @@
     "geom:bbox":"103.95944,1.37778,103.95944,1.37778",
     "geom:latitude":1.37778,
     "geom:longitude":103.95944,
+    "gn:admin1_code":"00",
+    "gn:asciiname":"Kampong Loyang",
+    "gn:country_code":"SG",
+    "gn:dem":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1880586,
+    "gn:latitude":1.37778,
+    "gn:longitude":103.95944,
+    "gn:modification_date":"2024-04-16",
+    "gn:name":"Kampong Loyang",
     "gn:population":15340,
+    "gn:timezone":"Asia/Singapore",
     "iso:country":"SG",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1729834131 (Singapore), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1880586: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1880586"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895093101,
-    "wof:lastmodified":1795747248,
+    "wof:lastmodified":1795933115,
     "wof:name":"Kampong Loyang",
     "wof:parent_id":1729834131,
     "wof:placetype":"locality",
