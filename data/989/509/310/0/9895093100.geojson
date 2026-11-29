@@ -9,7 +9,19 @@
     "geom:bbox":"103.77407,1.43254,103.77407,1.43254",
     "geom:latitude":1.43254,
     "geom:longitude":103.77407,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Marsiling",
+    "gn:country_code":"SG",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1880469,
+    "gn:latitude":1.43254,
+    "gn:longitude":103.77407,
+    "gn:modification_date":"2024-10-22",
+    "gn:name":"Marsiling",
     "gn:population":22000,
+    "gn:timezone":"Asia/Singapore",
     "iso:country":"SG",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1729834131 (Singapore), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1880469: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1880469"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895093100,
-    "wof:lastmodified":1795747248,
+    "wof:lastmodified":1795933115,
     "wof:name":"Marsiling",
     "wof:parent_id":1729834131,
     "wof:placetype":"locality",
